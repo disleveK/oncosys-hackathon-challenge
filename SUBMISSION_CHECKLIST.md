@@ -1,5 +1,7 @@
 # Submission checklist
 
+> **Submissions closed** at the code freeze on Saturday, November 14, 2026. This checklist is kept for reference.
+
 Submit through the judging form by the **code freeze: Saturday, November 14, 2:15 PM ET**.
 
 ## Before Saturday
