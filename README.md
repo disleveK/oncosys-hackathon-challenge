@@ -10,6 +10,8 @@
 <a href="starter/tcga_starter.ipynb"><img alt="Get the starter notebook" src="https://img.shields.io/badge/%E2%91%A2%20Get%20the%20starter-1a7f37?style=for-the-badge"></a>
 </p>
 
+You don’t need a GitHub account to open the starter. You’ll need to sign in to Google to run it in Colab. No Google account? [Run it on your computer](#run-it-on-your-computer).
+
 - **Explore the data:** seven data packs (tumor molecular data, tissue images, CT scans, cell lines, trial records) plus a 30-minute warm-up. The menu shows included starters, source downloads and viewer links.
 - **Pick a mission:** six featured products and optional custom builds, across two tracks.
 - **Run the starter:** download the notebook, see how each join shrinks the cohort, and find a matching pathology slide. Opening the slide depends on the external IDC viewer.
@@ -25,6 +27,17 @@ Build a web app, an AI agent, a visual workflow, or a tool that plugs into a not
 **The bar:** a judge can use your workflow without you narrating, and it shows **one result they can verify** and **one limitation they can inspect.**
 
 **The finale:** a Cohort Control Tower catches a silent change in a new data release, and a different team's Repair Review Desk receives the findings and makes the review decision, live, through the [shared format](format/README.md).
+
+## The week
+| When | What |
+|---|---|
+| **Wed, Nov 11, 7 PM ET** | Virtual kickoff. Form your team, pick a product, run the starter. [Slides (PDF)](kickoff/Cancer_AI_Lab_Kickoff.pdf) · [recording](https://the-open-accelerator.com/hackathon/upcoming/OncoSysHack/) |
+| **Thu, Nov 12, 1:30 PM ET** | Team registration closes ([form](https://red.ht/toa-oncosys-team-matching), teams of 3–5). Organizers then post **team pairs** in Discord. |
+| **Thu, Nov 12 · Checkpoint 1** | Post **one working result** in Discord: a screenshot or short clip of your tool producing something real from the data. |
+| **Fri, Nov 13 · Checkpoint 2** | **Swap repos with your paired team.** Each team clones the other's repo into a fresh folder, follows its README alone, and posts in Discord what worked and what broke. |
+| **Sat, Nov 14** | In person at the Cabral Center. You open your [sealed envelope](envelopes/README.md) at the start of your Q&A. Code freeze **2:15 PM**; demos 2:30–4:00 PM; awards 4:30 PM. |
+
+Checkpoints aren't part of the rubric, but Checkpoint 2 is the best way to find out, before judges do, whether your project runs on someone else's machine.
 
 ## The data packs
 | Pack | One record is… | Status |
@@ -45,7 +58,9 @@ Build a web app, an AI agent, a visual workflow, or a tool that plugs into a not
 | `starter/tcga_starter.ipynb` | The 15-minute starter |
 | `products/` | Six featured product briefs, practice inputs, and pitch-your-own ideas |
 | `data/` | Seven data packs: each with a README, sources and checksums, fetch script, and manifests |
+| `kickoff/` | Kickoff slides (PDF) |
 | `assets/` | The challenge page image |
+| `envelopes/` | Sealed envelopes: the unseen inputs for Saturday, plus a practice envelope ([how they work](envelopes/README.md)) |
 | `format/` | Shared findings format v0.2, validator and reference output |
 | `warmup/wisconsin/` | Optional 30-minute warm-up on a small dataset |
 | [`RULES.md`](RULES.md) · [`DATA_LICENSES.md`](DATA_LICENSES.md) | What's allowed, and how to credit the data |
@@ -58,6 +73,25 @@ Use **Get the starter notebook** above and download the `.ipynb` file (on GitHub
 The notebook includes its pinned helpers and manifests. It fetches and verifies the research tables directly from UCSC Xena. You need internet access, but no GitHub checkout, GitHub token, or separate helper download after you have the notebook.
 
 Maintainers: if any of the bundled helpers or manifests change, run `python starter/build_portable.py` and commit the regenerated notebook with them. Check it with `python starter/build_portable.py --check`.
+
+## Run it on your computer
+The local Jupyter route needs no Google account, and no GitHub account is needed to clone this public repo.
+
+```bash
+git clone https://github.com/disleveK/oncosys-hackathon-challenge.git
+```
+```bash
+cd oncosys-hackathon-challenge
+```
+```bash
+pip install -r requirements.txt
+```
+```bash
+python data/tcga-brca/fetch.py
+```
+```bash
+jupyter notebook starter/tcga_starter.ipynb
+```
 
 ## Recommended tools
 Use any stack. Start with the smallest toolset that lets someone else rerun your work. No paid account, hosted app, or AI coding assistant is required.
