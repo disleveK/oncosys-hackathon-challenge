@@ -1,5 +1,7 @@
 # Sealed envelopes: how you get the unseen input on Saturday
 
+> **The event has ended.** Teams opened the numbered envelopes (E01 to E24) at their Q&A on November 14, 2026, and they're kept here for reference. The practice envelope below still works.
+
 On Saturday, judges run your tool on something you haven't seen. You won't download anything in the room. The inputs are already in this folder, **sealed**. At the start of your Q&A, a judge gives you an **envelope number** and a **four-word code**, and you open it:
 
 ```

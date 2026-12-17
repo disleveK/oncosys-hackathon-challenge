@@ -1,5 +1,7 @@
 # OncoSys Cancer AI Lab: Healthcare AI Hackathon
 
+> **This hackathon has ended.** It ran November 11–14, 2026, and this repository is kept as an archive. The data packs, starter notebook, product briefs and practice envelope still work. Registration, checkpoints, judging and the numbered sealed envelopes are closed.
+
 ![A real breast cancer slide from TCGA (left) beside an AI model's map of where immune cells are likely (right)](assets/hero_tissue_ai.jpg)
 
 **Left:** a real H&E slide from TCGA (patient TCGA-OL-A5RW). **Right:** a published AI model's estimate of where tumor-infiltrating lymphocytes are. Its highest patch probability is 0.63, and at its own threshold it calls just one patch positive. **Is that result right, and how would anyone check?** That's what you'll build tools for.
@@ -28,7 +30,7 @@ Build a web app, an AI agent, a visual workflow, or a tool that plugs into a not
 
 **The finale:** a Cohort Control Tower catches a silent change in a new data release, and a different team's Repair Review Desk receives the findings and makes the review decision, live, through the [shared format](format/README.md).
 
-## The week
+## The week (November 11–14, 2026)
 | When | What |
 |---|---|
 | **Wed, Nov 11, 7 PM ET** | Virtual kickoff. Form your team, pick a product, run the starter. [Slides (PDF)](kickoff/Cancer_AI_Lab_Kickoff.pdf) · [recording](https://the-open-accelerator.com/hackathon/upcoming/OncoSysHack/) |
@@ -37,7 +39,7 @@ Build a web app, an AI agent, a visual workflow, or a tool that plugs into a not
 | **Fri, Nov 13 · Checkpoint 2** | **Swap repos with your paired team.** Each team clones the other's repo into a fresh folder, follows its README alone, and posts in Discord what worked and what broke. |
 | **Sat, Nov 14** | In person at the Cabral Center. You open your [sealed envelope](envelopes/README.md) at the start of your Q&A. Code freeze **2:15 PM**; demos 2:30–4:00 PM; awards 4:30 PM. |
 
-Checkpoints aren't part of the rubric, but Checkpoint 2 is the best way to find out, before judges do, whether your project runs on someone else's machine.
+Checkpoints weren't part of the rubric, but Checkpoint 2 was the best way to find out, before judges do, whether your project runs on someone else's machine.
 
 ## The data packs
 | Pack | One record is… | Status |
@@ -60,7 +62,7 @@ Checkpoints aren't part of the rubric, but Checkpoint 2 is the best way to find 
 | `data/` | Seven data packs: each with a README, sources and checksums, fetch script, and manifests |
 | `kickoff/` | Kickoff slides (PDF) |
 | `assets/` | The challenge page image |
-| `envelopes/` | Sealed envelopes: the unseen inputs for Saturday, plus a practice envelope ([how they work](envelopes/README.md)) |
+| `envelopes/` | Sealed envelopes: the unseen inputs used at the in-person event, plus a practice envelope ([how they work](envelopes/README.md)) |
 | `format/` | Shared findings format v0.2, validator and reference output |
 | `warmup/wisconsin/` | Optional 30-minute warm-up on a small dataset |
 | [`RULES.md`](RULES.md) · [`DATA_LICENSES.md`](DATA_LICENSES.md) | What's allowed, and how to credit the data |
